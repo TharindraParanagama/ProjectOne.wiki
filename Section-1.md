@@ -1,7 +1,5 @@
 # Documentation ProjectOne
 
-***
-
 ## What is BookOutlet?
 
 This is a platform that connects book lovers with our large and diverse book collection offered by our renowned suppliers. This product is a web-based application that is light-weight, fast, and holds a solid server-side development via Express.
