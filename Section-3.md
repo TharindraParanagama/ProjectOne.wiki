@@ -1,4 +1,4 @@
-### Project Structure
+### Project's Folder Structure
 * front-end: Root folder that holds the front end files
 * public: subfolder within the root folder that holds the index.html and the favicon.
 * src: subfolder within the root folder that holds the js and jsx files of the dynamic web page
