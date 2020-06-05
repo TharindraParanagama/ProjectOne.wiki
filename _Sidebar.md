@@ -5,4 +5,6 @@
 ### Section 2
 * Features of the product
 * API routes
+### Section 3
+* Project's Folder Structure
 
